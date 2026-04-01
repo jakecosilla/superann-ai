@@ -6,7 +6,7 @@ SuperAnn AI is an enterprise-grade platform designed to streamline and automate 
 
 The project follows **Clean Architecture** with **Vertical Slices** to maintain high maintainability and scalability.
 
-- **Backend**: .NET 8 with Entity Framework Core, implementing global query filters for multi-tenant data isolation.
+- **Backend**: .NET 10 with Entity Framework Core, implementing global query filters for multi-tenant data isolation.
 - **Frontend**: React with Vite, Tailwind CSS, and custom UI components for a premium, fintech-inspired dashboard experience.
 - **AI Engine**: Integrated agentic AI for compliance monitoring, anomaly detection, and advanced financial analytics.
 - **Database**: PostgreSQL / SQL Server (configured via `docker-compose`).
@@ -22,7 +22,7 @@ The project follows **Clean Architecture** with **Vertical Slices** to maintain 
 
 ### prerequisites
 
-- .NET 8 SDK
+- .NET 10 SDK
 - Node.js (v18+)
 - Docker (optional, for database & backend services)
 
