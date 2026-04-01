@@ -1,0 +1,15 @@
+/Users/jakerayosilla/Documents/Repos/SuperAnnAI/backend/src/SuperAnnAI.Application/obj/Debug/net10.0/SuperAnnAI.Application.csproj.AssemblyReference.cache
+/Users/jakerayosilla/Documents/Repos/SuperAnnAI/backend/src/SuperAnnAI.Application/obj/Debug/net10.0/SuperAnnAI.Application.GeneratedMSBuildEditorConfig.editorconfig
+/Users/jakerayosilla/Documents/Repos/SuperAnnAI/backend/src/SuperAnnAI.Application/obj/Debug/net10.0/SuperAnnAI.Application.AssemblyInfoInputs.cache
+/Users/jakerayosilla/Documents/Repos/SuperAnnAI/backend/src/SuperAnnAI.Application/obj/Debug/net10.0/SuperAnnAI.Application.AssemblyInfo.cs
+/Users/jakerayosilla/Documents/Repos/SuperAnnAI/backend/src/SuperAnnAI.Application/obj/Debug/net10.0/SuperAnnAI.Application.csproj.CoreCompileInputs.cache
+/Users/jakerayosilla/Documents/Repos/SuperAnnAI/backend/src/SuperAnnAI.Application/bin/Debug/net10.0/SuperAnnAI.Application.deps.json
+/Users/jakerayosilla/Documents/Repos/SuperAnnAI/backend/src/SuperAnnAI.Application/bin/Debug/net10.0/SuperAnnAI.Application.dll
+/Users/jakerayosilla/Documents/Repos/SuperAnnAI/backend/src/SuperAnnAI.Application/bin/Debug/net10.0/SuperAnnAI.Application.pdb
+/Users/jakerayosilla/Documents/Repos/SuperAnnAI/backend/src/SuperAnnAI.Application/bin/Debug/net10.0/SuperAnnAI.Domain.dll
+/Users/jakerayosilla/Documents/Repos/SuperAnnAI/backend/src/SuperAnnAI.Application/bin/Debug/net10.0/SuperAnnAI.Domain.pdb
+/Users/jakerayosilla/Documents/Repos/SuperAnnAI/backend/src/SuperAnnAI.Application/obj/Debug/net10.0/SuperAnn.261F3A78.Up2Date
+/Users/jakerayosilla/Documents/Repos/SuperAnnAI/backend/src/SuperAnnAI.Application/obj/Debug/net10.0/SuperAnnAI.Application.dll
+/Users/jakerayosilla/Documents/Repos/SuperAnnAI/backend/src/SuperAnnAI.Application/obj/Debug/net10.0/refint/SuperAnnAI.Application.dll
+/Users/jakerayosilla/Documents/Repos/SuperAnnAI/backend/src/SuperAnnAI.Application/obj/Debug/net10.0/SuperAnnAI.Application.pdb
+/Users/jakerayosilla/Documents/Repos/SuperAnnAI/backend/src/SuperAnnAI.Application/obj/Debug/net10.0/ref/SuperAnnAI.Application.dll

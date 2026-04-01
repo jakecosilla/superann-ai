@@ -1,0 +1,6 @@
+@SuperAnnAI.Api_HostAddress = http://localhost:5064
+
+GET {{SuperAnnAI.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

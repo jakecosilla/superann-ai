@@ -1,0 +1,17 @@
+/Users/jakerayosilla/Documents/Repos/SuperAnnAI/backend/src/SuperAnnAI.Infrastructure/obj/Debug/net10.0/SuperAnnAI.Infrastructure.csproj.AssemblyReference.cache
+/Users/jakerayosilla/Documents/Repos/SuperAnnAI/backend/src/SuperAnnAI.Infrastructure/obj/Debug/net10.0/SuperAnnAI.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+/Users/jakerayosilla/Documents/Repos/SuperAnnAI/backend/src/SuperAnnAI.Infrastructure/obj/Debug/net10.0/SuperAnnAI.Infrastructure.AssemblyInfoInputs.cache
+/Users/jakerayosilla/Documents/Repos/SuperAnnAI/backend/src/SuperAnnAI.Infrastructure/obj/Debug/net10.0/SuperAnnAI.Infrastructure.AssemblyInfo.cs
+/Users/jakerayosilla/Documents/Repos/SuperAnnAI/backend/src/SuperAnnAI.Infrastructure/obj/Debug/net10.0/SuperAnnAI.Infrastructure.csproj.CoreCompileInputs.cache
+/Users/jakerayosilla/Documents/Repos/SuperAnnAI/backend/src/SuperAnnAI.Infrastructure/bin/Debug/net10.0/SuperAnnAI.Infrastructure.deps.json
+/Users/jakerayosilla/Documents/Repos/SuperAnnAI/backend/src/SuperAnnAI.Infrastructure/bin/Debug/net10.0/SuperAnnAI.Infrastructure.dll
+/Users/jakerayosilla/Documents/Repos/SuperAnnAI/backend/src/SuperAnnAI.Infrastructure/bin/Debug/net10.0/SuperAnnAI.Infrastructure.pdb
+/Users/jakerayosilla/Documents/Repos/SuperAnnAI/backend/src/SuperAnnAI.Infrastructure/bin/Debug/net10.0/SuperAnnAI.Application.dll
+/Users/jakerayosilla/Documents/Repos/SuperAnnAI/backend/src/SuperAnnAI.Infrastructure/bin/Debug/net10.0/SuperAnnAI.Domain.dll
+/Users/jakerayosilla/Documents/Repos/SuperAnnAI/backend/src/SuperAnnAI.Infrastructure/bin/Debug/net10.0/SuperAnnAI.Application.pdb
+/Users/jakerayosilla/Documents/Repos/SuperAnnAI/backend/src/SuperAnnAI.Infrastructure/bin/Debug/net10.0/SuperAnnAI.Domain.pdb
+/Users/jakerayosilla/Documents/Repos/SuperAnnAI/backend/src/SuperAnnAI.Infrastructure/obj/Debug/net10.0/SuperAnn.ED216B3A.Up2Date
+/Users/jakerayosilla/Documents/Repos/SuperAnnAI/backend/src/SuperAnnAI.Infrastructure/obj/Debug/net10.0/SuperAnnAI.Infrastructure.dll
+/Users/jakerayosilla/Documents/Repos/SuperAnnAI/backend/src/SuperAnnAI.Infrastructure/obj/Debug/net10.0/refint/SuperAnnAI.Infrastructure.dll
+/Users/jakerayosilla/Documents/Repos/SuperAnnAI/backend/src/SuperAnnAI.Infrastructure/obj/Debug/net10.0/SuperAnnAI.Infrastructure.pdb
+/Users/jakerayosilla/Documents/Repos/SuperAnnAI/backend/src/SuperAnnAI.Infrastructure/obj/Debug/net10.0/ref/SuperAnnAI.Infrastructure.dll

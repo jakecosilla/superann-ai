@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="SuperAnnAI.Api/SuperAnnAI.Api.csproj" />
+  <Project Path="SuperAnnAI.Application/SuperAnnAI.Application.csproj" />
+  <Project Path="SuperAnnAI.Domain/SuperAnnAI.Domain.csproj" />
+  <Project Path="SuperAnnAI.Infrastructure/SuperAnnAI.Infrastructure.csproj" />
+</Solution>
